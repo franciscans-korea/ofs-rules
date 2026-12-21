@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>재속프란치스코회 규정 찾기</title>
+<meta name="claude:search" content="재속프란치스코회의 회칙, 회헌, 예절서, 한국 국가규정, 국가세칙을 한곳에 모아 질문이나 낱말로 관련 조항 원문을 찾아 주는 휴대폰용 검색 앱입니다. 검색창과 주제 버튼으로 찾고, 조항마다 상위·하위 규정의 참조 조항으로 이어집니다. 규정집, 법규 검색, 조문 찾기 도구와 비슷합니다.">
+<meta name="theme-color" content="#fbf5ee">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="규정 찾기">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;
+--ink:light-dark(#1d1a17,#f4efe9);--soft:light-dark(#5b534c,#c4b9ae);
+--glass:light-dark(rgba(255,255,255,.52),rgba(44,38,34,.48));
+--glass2:light-dark(rgba(255,255,255,.72),rgba(40,34,30,.66));
+--glass3:light-dark(rgba(255,255,255,.38),rgba(255,255,255,.07));
+--edge:light-dark(rgba(255,255,255,.85),rgba(255,255,255,.14));
+--line:light-dark(rgba(60,45,30,.10),rgba(255,255,255,.10));
+--hi:light-dark(rgba(255,255,255,.9),rgba(255,255,255,.10));
+--shadow:0 10px 30px light-dark(rgba(90,60,30,.12),rgba(0,0,0,.45)),0 1px 2px light-dark(rgba(90,60,30,.06),rgba(0,0,0,.3));
+--blur:blur(22px) saturate(180%);
+--acc:light-dark(#b9581a,#f3a45c);--accA:#f3a052;--accB:#d4692a;
+--mark:light-dark(rgba(255,190,110,.55),rgba(240,160,80,.35));
+--r:#8a5b33;--c:#c0532c;--t:#7d5db0;--s:#2c74b5;--b:#2f8a7c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:light-dark(#fbf5ee,#120f0d)}
+body{margin:0;color:var(--ink);font:18px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;min-height:100vh}
+body::before{content:'';position:fixed;inset:-10%;z-index:-1;pointer-events:none;
+ background:
+ radial-gradient(38% 30% at 12% 8%,light-dark(rgba(255,176,110,.75),rgba(190,100,40,.45)),transparent 70%),
+ radial-gradient(40% 32% at 92% 14%,light-dark(rgba(140,196,255,.70),rgba(50,100,170,.42)),transparent 70%),
+ radial-gradient(42% 34% at 8% 78%,light-dark(rgba(170,222,170,.62),rgba(50,120,80,.35)),transparent 70%),
+ radial-gradient(40% 34% at 94% 86%,light-dark(rgba(214,182,255,.62),rgba(110,70,170,.38)),transparent 70%),
+ radial-gradient(30% 24% at 55% 50%,light-dark(rgba(255,226,170,.55),rgba(150,110,40,.25)),transparent 70%)}
+button,input{font:inherit;color:inherit}
+button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--accB);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 유리판 공통 */
+.pill,.chips button,#chiptog,.fs,.tabs button,.art,.more,.note,.facets,.intro,.ex button,.toc,.mine button,.rec button,.sugg,#home,#topbar .tb,#totop{
+ background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+ border:1px solid var(--edge);box-shadow:var(--shadow),inset 0 1px 0 var(--hi)}
+.btnA,.pill button,.intro .ok,.sugg button,.facets button[aria-pressed=true],.tabs button[aria-pressed=true]{
+ background:linear-gradient(180deg,var(--accA),var(--accB));color:#fff;border:1px solid rgba(255,255,255,.35);
+ box-shadow:0 6px 16px rgba(212,105,42,.35),inset 0 1px 0 rgba(255,255,255,.55)}
+
+/* 첫 화면 */
+.hero{position:relative;padding:26px 0 8px}
+.tau-bg{pointer-events:none;position:absolute;right:-24px;top:4px;width:190px;height:230px;fill:light-dark(rgba(185,88,26,.07),rgba(243,164,92,.07));stroke:none}
+.hero .wrap{position:relative}
+.brand{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:700;color:var(--acc);padding:6px 12px 6px 9px;border-radius:999px;background:var(--glass3);border:1px solid var(--edge)}
+.brand svg{width:18px;height:18px;fill:var(--acc);stroke:none}
+.hero h1{font-size:36px;line-height:1.12;margin:18px 0 6px;font-weight:800;letter-spacing:-.035em}
+.hero p{margin:0 0 20px;font-size:16px;color:var(--soft)}
+.pill{display:flex;align-items:center;gap:6px;border-radius:999px;padding:6px 6px 6px 18px;background:var(--glass2)}
+.pill .ico{flex:none;width:22px;height:22px;color:var(--soft)}
+.pill input{flex:1;height:50px;border:0;background:transparent;font-size:18px;color:var(--ink);outline:none}
+.pill input::placeholder{color:light-dark(#8d837a,#9d9389)}
+.pill button{flex:none;height:50px;padding:0 22px;border-radius:999px;font-weight:800;cursor:pointer}
+.pill.sm{padding:4px 4px 4px 14px;box-shadow:none;border-color:var(--line)}
+.pill.sm input{height:44px;font-size:17px}.pill.sm button{height:44px;padding:0 16px}
+.topics{padding-top:18px}
+.sec{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:0}
+.sech{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+#chiptog{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 14px;border-radius:999px;color:var(--acc);font-size:15px;font-weight:700;cursor:pointer}
+#chiptog[aria-expanded=true] svg{transform:rotate(180deg)}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:560px){.chips{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chips button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:96px;padding:12px 6px;border-radius:24px;cursor:pointer;font-size:15px;font-weight:650;line-height:1.3;text-align:center;letter-spacing:-.02em;transition:transform .15s}
+.chips button:active{transform:scale(.96)}
+.chips button .ti{display:grid;place-items:center;width:44px;height:44px;border-radius:15px;color:#fff;font-size:22px;background:linear-gradient(160deg,var(--c1,#f3a052),var(--c2,#d4692a));box-shadow:0 4px 12px var(--c3,rgba(212,105,42,.35)),inset 0 1px 0 rgba(255,255,255,.5)}
+.chips button[aria-pressed=true]{outline:2.5px solid var(--accB)}
+.chips .extra{display:none}.chips.open .extra{display:flex}
+
+/* 결과 위쪽 떠 있는 막대 */
+#topbar{position:sticky;top:0;z-index:5;padding:10px 0 6px}
+#topbar[hidden]{display:none}
+#topbar .tb{display:flex;gap:6px;align-items:center;padding:6px;border-radius:999px;max-width:740px;margin:0 auto;width:calc(100% - 20px);background:var(--glass2)}
+#home{flex:none;display:flex;align-items:center;gap:2px;height:46px;padding:0 12px 0 8px;border-radius:999px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:none}
+#home svg{width:22px;height:22px}
+#f2{flex:1;background:var(--glass3)!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+
+/* 도구 줄 */
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:18px 0 6px}
+.bar .info{font-size:17px;font-weight:800;flex:1 1 auto}
+.fs{display:flex;align-items:center;border-radius:999px;padding:3px}
+.fsl{font-size:13px;color:var(--soft);padding:0 6px 0 12px}
+.fs button{min-width:50px;height:42px;border-radius:999px;border:0;background:transparent;cursor:pointer;font-weight:800}
+.fs button:active{background:var(--glass3)}
+.fs button:disabled{opacity:.3;cursor:default}
+.fs .a1{font-size:15px}.fs .a2{font-size:20px}
+#out{font-size:var(--fs,20px)}
+.tabs{display:flex;gap:6px;width:100%;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px}
+.tabs button{flex:none;min-height:42px;padding:4px 16px;border-radius:999px;cursor:pointer;font-size:15px;font-weight:650}
+#tocbtn{margin-left:auto}
+
+/* 결과 묶음과 카드 */
+.group h2{font-size:1.05em;font-weight:800;margin:26px 0 12px;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
+.group h2 .n{font-size:.72em;font-weight:700;color:var(--soft);background:var(--glass3);border:1px solid var(--edge);border-radius:999px;padding:1px 10px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;box-shadow:0 0 0 4px color-mix(in srgb,currentColor 0%,transparent)}
+.art{border-radius:26px;padding:16px 18px 12px;margin:0 0 14px;background:var(--glass2);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%)}
+.ah{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.badge{display:inline-flex;align-items:center;height:26px;padding:0 11px;border-radius:999px;background:color-mix(in srgb,var(--k) 16%,transparent);border:1px solid color-mix(in srgb,var(--k) 28%,transparent);color:light-dark(var(--k),color-mix(in srgb,var(--k) 50%,white));font-size:13px;font-weight:800}
+.art h3{margin:4px 0 0;font-size:1.06em;line-height:1.4;font-weight:800;letter-spacing:-.02em;width:100%}
+.art h3 button{all:unset;cursor:pointer}
+.where{font-size:.78em;color:var(--soft);margin:2px 0 10px}
+.art p{margin:6px 0}
+.art .li{padding-left:1.1em;text-indent:-1.1em}
+mark{background:var(--mark);color:inherit;border-radius:5px;padding:0 2px}
+.fold .body{max-height:9.6em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.fold.opened .body,.fold.short .body{max-height:none;-webkit-mask-image:none;mask-image:none}
+.fold.short .open{display:none}
+.acts{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.acts button{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:4px 14px;border-radius:999px;border:1px solid var(--edge);background:var(--glass3);cursor:pointer;font-size:.82em;font-weight:700}
+.acts button svg{width:18px;height:18px}
+.acts .open{margin-right:auto;color:var(--acc)}
+.acts .star.on{color:#d08a14}.acts .star.on svg{fill:currentColor}
+.rel{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center;font-size:.82em}
+.rel span{color:var(--soft);font-weight:650;margin-right:2px}
+.rel button{min-height:40px;padding:2px 12px;border-radius:999px;border:1px solid var(--edge);background:var(--glass3);cursor:pointer;font-size:inherit}
+.more{display:block;width:100%;min-height:52px;border-radius:22px;cursor:pointer;font-size:.88em;font-weight:700;color:var(--acc);margin:4px 0 10px}
+#back{color:var(--ink);text-align:start;padding:0 18px}
+.empty{padding:16px 0;color:var(--soft)}
+.note{border-radius:18px;padding:12px 16px;font-size:.85em;color:var(--soft);margin:12px 0 0}
+.facets{margin:12px 0 4px;padding:14px;border-radius:24px}
+.facets span{display:block;font-size:.82em;color:var(--soft);font-weight:700;margin-bottom:8px}
+.facets div{display:flex;flex-wrap:wrap;gap:6px}
+.facets button{min-height:42px;padding:4px 14px;border-radius:999px;border:1px solid var(--edge);background:var(--glass3);cursor:pointer;font-size:.85em;font-weight:650}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,10px);background:light-dark(rgba(30,25,20,.82),rgba(250,245,240,.9));color:light-dark(#fff,#1d1a17);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);padding:12px 20px;border-radius:999px;font-size:16px;opacity:0;pointer-events:none;transition:.2s;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#totop{position:fixed;right:16px;bottom:22px;z-index:8;width:56px;height:56px;border-radius:50%;color:var(--acc);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:.2s;background:var(--glass2)}
+#totop.on{opacity:1;pointer-events:auto;transform:none}#totop svg{width:26px;height:26px}
+
+/* 첫 화면 안내·예시·저장·최근 */
+.intro{border-radius:26px;padding:18px 18px 16px;margin:16px 0 6px;background:var(--glass2)}
+.intro h2{margin:2px 0 8px;font-size:1.08em;font-weight:800}
+.intro ul{margin:0;padding:0;list-style:none}
+.intro li{position:relative;margin:8px 0;padding-left:24px;font-size:.95em}
+.intro li::before{content:'';position:absolute;left:2px;top:.55em;width:10px;height:10px;border-radius:50%;background:linear-gradient(160deg,var(--accA),var(--accB))}
+.intro .ok{margin-top:12px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:800;cursor:pointer}
+.exh{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:26px 0 12px}
+.exh .clr{float:right;font-size:14px;font-weight:650;color:var(--soft);background:none;border:0;min-height:36px;cursor:pointer}
+.ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.ex button{display:flex;align-items:center;gap:12px;min-height:58px;text-align:start;padding:10px 16px;border-radius:22px;cursor:pointer;font-size:.95em;font-weight:650}
+.ex button::before{content:'';flex:none;width:32px;height:32px;border-radius:11px;background:linear-gradient(160deg,var(--accA),var(--accB)) ;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.ex button{position:relative}
+.ex button::after{content:'';position:absolute;left:24px;top:50%;width:18px;height:18px;margin-top:-9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6'/%3E%3Cpath d='m19 19-3.5-3.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.mine{display:flex;flex-direction:column;gap:8px}
+.mine button{display:flex;align-items:center;gap:10px;min-height:54px;text-align:start;padding:8px 16px;border-radius:20px;cursor:pointer;font-size:.92em;font-weight:650}
+.mine .badge{flex:none}
+.rec{display:flex;flex-wrap:wrap;gap:8px}
+.rec button{min-height:46px;padding:4px 16px;border-radius:999px;cursor:pointer;font-size:.9em;font-weight:650}
+.sugg{border-radius:22px;padding:12px 16px;margin:14px 0 0;font-size:.92em}
+.sugg button{margin:6px 6px 0 0;min-height:44px;padding:0 16px;border-radius:999px;font-weight:700;cursor:pointer}
+
+/* 목차 */
+.toc{border-radius:26px;padding:4px 16px;margin-top:10px;background:var(--glass2)}
+.toc details{border-bottom:1px solid var(--line);padding:4px 0}
+.toc details:last-child{border-bottom:0}
+.toc summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:800}
+.toc ul{list-style:none;margin:0;padding:0 0 8px}
+.toc li button{all:unset;cursor:pointer;display:block;padding:9px 4px;font-size:.9em}
+.toc h4{margin:14px 0 2px;font-size:.8em;color:var(--soft)}
+
+footer{margin-top:44px;padding:26px 0 48px;font-size:15px;color:var(--soft)}
+footer .wrap{background:var(--glass3);border:1px solid var(--edge);border-radius:26px;padding:6px 20px 16px}
+footer h2{font-size:15px;color:var(--ink);margin:16px 0 4px;font-weight:800}
+footer p,footer li{margin:4px 0}
+footer ul{padding-left:1.2em;margin:4px 0}
+
+</style>
+</head>
+<body>
+
+<header>
+ <div class="hero">
+  <svg class="tau-bg" viewBox="0 0 200 240" aria-hidden="true"><path d="M20 30 Q100 10 180 30 L176 62 Q140 54 116 56 L120 220 Q100 232 80 220 L84 56 Q60 54 24 62 Z"/></svg>
+  <div class="wrap">
+   <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5Q12 4 20 5.5L19.6 8.4Q16 7.8 13.6 8L14 20.5Q12 21.6 10 20.5L10.4 8Q8 7.8 4.4 8.4Z"/></svg>재속프란치스코회 규정 찾기</div>
+   <h1>무엇이 궁금하신가요?</h1>
+   <p>회칙 · 회헌 · 예절서 · 국가규정 · 국가세칙의 원문을 찾아 드립니다.</p>
+   <form id="f" class="pill" role="search">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="q" type="search" placeholder="예: 평의원이 중간에 그만두면?" aria-label="질문이나 낱말" autocomplete="off" enterkeyhint="search">
+    <button id="go" type="submit">찾기</button>
+   </form>
+  </div>
+ </div>
+ <section class="wrap topics">
+  <div class="sech"><h2 class="sec">주제로 찾기</h2><button id="chiptog" type="button" aria-expanded="false">모든 주제 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+  <div class="chips" id="chips"></div>
+ </section>
+</header>
+
+<div id="topbar" hidden>
+ <div class="wrap tb">
+  <button id="home" type="button" aria-label="검색 화면으로 돌아가기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>처음</span></button>
+  <form id="f2" class="pill sm" role="search">
+   <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+   <input id="q2" type="search" placeholder="다시 찾기" aria-label="다시 찾기" autocomplete="off" enterkeyhint="search">
+   <button type="submit">찾기</button>
+  </form>
+ </div>
+</div>
+
+<main class="wrap">
+ <div class="bar">
+  <div class="info" id="info">불러오는 중…</div>
+  <div class="fs" role="group" aria-label="글자 크기"><span class="fsl">글자</span><button id="fsm" class="a1" type="button" aria-label="글자 작게">가−</button><button id="fsp" class="a2" type="button" aria-label="글자 크게">가+</button></div>
+  <div class="tabs" id="tabs"></div>
+ </div>
+ <div id="out"></div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <h2>이 앱은 조항을 찾아 보여 줄 뿐, 해석하지 않습니다</h2>
+  <p>규정의 해석과 적용은 해당 평의회와 영적보조자의 몫입니다. 찾은 조항은 반드시 상위 규정과 함께 읽으십시오.</p>
+  <h2>출처</h2>
+  <ul>
+   <li>회칙·회헌·예절서: 『발자취를 따라서』(재속 프란치스코회 한국 국가 평의회, 2001년 판). 사진본을 글자로 옮기며 교정했습니다. 각주는 싣지 않았습니다. 예절서 안의 성서 독서·시편 본문은 싣지 않고 출처만 적었습니다.</li>
+   <li>국가규정·국가세칙: 『국가규정과 국가세칙』 개정발행본(2020년 5월 15일). 국가규정은 2016년 승인본, 국가세칙은 2020년 2월 제37차 국가총회 개정본입니다.</li>
+  </ul>
+  <h2>낱말 안내</h2>
+  <p>2001년 번역 회칙·회헌의 ‘회장·부회장’은 국가규정·세칙의 ‘봉사자·부봉사자’와 같은 직무입니다. 검색은 두 낱말을 함께 찾습니다.</p>
+  <h2>휴대폰 홈 화면에 두기</h2>
+  <p>아이폰은 사파리의 공유 버튼에서 ‘홈 화면에 추가’, 안드로이드는 크롬 메뉴(⋮)에서 ‘홈 화면에 추가’를 누르면 앱처럼 아이콘이 생깁니다.</p>
+ </div>
+</footer>
+
+<button id="totop" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+const DOCS=[['회칙','R','var(--r)'],['회헌','C','var(--c)'],['예절서','T','var(--t)'],['국가규정','S','var(--s)'],['국가세칙','B','var(--b)']];
+const COLOR=Object.fromEntries(DOCS.map(d=>[d[0],d[2]]));
+const EXAMPLES=['종신서약은 몇 살부터?','회비를 안 내면?','평의원이 중간에 그만두면?','서약식 때 배지는?','영적보조자도 투표하나요?','다른 형제회로 옮기고 싶어요','선거 정족수는?','회헌 41조'];
+const ls={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let SAVED=ls.get('ofs-saved',[]), RECENT=ls.get('ofs-recent',[]);
+const TICON={"서약": "<path d=\"M7 11l3 3 7-7\"/><circle cx=\"12\" cy=\"12\" r=\"9\"/>", "입회": "<path d=\"M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4\"/><path d=\"M10 16l4-4-4-4M14 12H4\"/>", "지원기": "<path d=\"M12 21v-9\"/><path d=\"M12 12c0-4 3-7 8-7 0 5-3 7-8 7zM12 14c0-3-2-5-7-5 0 4 2 5 7 5z\"/>", "양성": "<path d=\"M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z\"/>", "선거": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"9\" rx=\"2\"/><path d=\"M9 11V5h6v6M8 15h8\"/>", "회비·재정·회계": "<ellipse cx=\"12\" cy=\"6\" rx=\"7\" ry=\"3\"/><path d=\"M5 6v6c0 1.7 3 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3 3 7 3s7-1.3 7-3v-6\"/>", "퇴회·정지·제명": "<path d=\"M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4\"/><path d=\"M16 16l4-4-4-4M20 12H10\"/>", "예식·기도": "<path d=\"M12 3c2 3 3 4.5 3 6.5a3 3 0 0 1-6 0C9 7.5 10 6 12 3z\"/><rect x=\"8\" y=\"13\" width=\"8\" height=\"8\" rx=\"1.5\"/>", "월례회·모임": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/>", "총회": "<circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M3 20a6 6 0 0 1 12 0M15 20a5 5 0 0 1 6-4.5\"/>", "평의회": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"3.5\" r=\"1.5\"/><circle cx=\"20.5\" cy=\"12\" r=\"1.5\"/><circle cx=\"12\" cy=\"20.5\" r=\"1.5\"/><circle cx=\"3.5\" cy=\"12\" r=\"1.5\"/>", "봉사자(회장)": "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M5 21a7 7 0 0 1 14 0\"/>", "사임·해임·공석": "<path d=\"M7 21v-5M17 21v-5M5 16h14M7 16V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v10\"/>", "전출입": "<path d=\"M7 7h13l-3-3M17 17H4l3 3\"/>", "특별배려회원": "<path d=\"M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z\"/>", "영적보조": "<path d=\"M4 6q8-2 16 0l-.5 3q-3-.6-5.5-.5L14.5 21h-5L10 8.5Q7.5 8.4 4.5 9z\"/>", "형제적 방문·사목 방문": "<path d=\"M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z\"/>", "프란치스칸 청년회(유프라)": "<path d=\"M12 3l2.2 5.6L20 9l-4.5 3.8L17 19l-5-3.2L7 19l1.5-6.2L4 9l5.8-.4z\"/>", "외적 표지": "<circle cx=\"12\" cy=\"9\" r=\"6\"/><path d=\"M8.5 13.5L7 21l5-2.5 5 2.5-1.5-7.5\"/>", "장례·선종 회원": "<path d=\"M12 3v18M7 8h10\"/>", "대사(전대사)": "<circle cx=\"8\" cy=\"15\" r=\"4\"/><path d=\"M11 12l9-9M17 6l3 3M15 8l2 2\"/>", "복음적 생활·영성": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2\"/>"};
+const TOPICS=['서약','입회','지원기','양성','선거','회비·재정·회계','퇴회·정지·제명','예식·기도','월례회·모임','총회','평의회','봉사자(회장)','사임·해임·공석','전출입','특별배려회원','영적보조','형제적 방문·사목 방문','프란치스칸 청년회(유프라)','외적 표지','장례·선종 회원','대사(전대사)','복음적 생활·영성'];
+// 일상말 → 규정 낱말 (검색할 때 함께 찾는다)
+const GROUPS=[
+ ['역할','임무','직무','의무','책임','하는 일','권한','소임'],
+ ['자격','조건','요건'],
+ ['절차','방법','순서','진행'],
+ ['요청','청하','신청','청원'],
+ ['임명','선임','지명','위임'],
+ ['투표권','선거권','의결권','투표'],
+ ['해임','면직'],
+ ['사임','사퇴','사표'],
+ ['기간','기한','동안'],
+ ['목적','취지'],
+ ['구성','구성원','구성된다'],
+ ['보고','보고서','결과보고'],
+ ['교육','양성'],
+ ['모임','회합','집회','월례회'],
+ ['기록','장부','기록부','회의록'],
+];
+const SYN=[
+ ['회장',['봉사자']],['부회장',['부봉사자']],['봉사자',['회장']],['부봉사자',['부회장']],
+ ['평의원',['평의회원']],['평의회원',['평의원']],['임원',['평의회','평의원','봉사자','직무']],
+ ['그만',['사임','퇴회','공석']],['사퇴',['사임']],['물러',['사임','퇴임']],['관두',['사임','퇴회']],['중도',['공석','사임']],['중간',['공석','사임']],['빈자리',['공석','궐위']],['결원',['공석','궐위']],
+ ['탈퇴',['퇴회','결정적 퇴회']],['나가',['퇴회','전출']],['쉬',['잠정적 퇴회','잠정적 처분']],['휴회',['잠정적 퇴회','잠정적 처분']],['쫓겨',['제명','축출']],['내보',['제명','정지']],['징계',['정지','제명','처분']],['자격정지',['정지']],['다시 들어',['재입회']],['돌아오',['재입회']],['억울',['상소','부당한 처분']],['이의',['상소','제소']],
+ ['나이',['연령','세 이상','만']],['몇 살',['연령','만']],['살',['연령','만']],['기간',['년','기간']],
+ ['들어가',['입회']],['가입',['입회','지원기']],['처음',['지원기','지원자','입회']],['신입',['지원자','입회자','지원기']],['새 회원',['지원자','입회','성소']],['홍보',['성소','성소계발']],
+ ['교육',['양성']],['공부',['양성','영속적 양성']],['강의',['영속적 양성','양성']],['양성담당',['양성 담당','양성담당']],
+ ['약속',['서약']],['종신',['종신서약']],['유기',['유기서약']],['서약식',['서약식','서약예절','예식서']],['갱신',['서약갱신','갱신']],
+ ['돈',['회비','재정','회계','기금']],['회비',['회비','의무금','분담']],['헌금',['회비','기금']],['장부',['회계','장부']],['감사',['감사','회계감사']],['예산',['예산','재정']],['통장',['회계','재정']],
+ ['모임',['월례회','회합','모임']],['월례',['월례회']],['결석',['참석','출석','특별배려회원']],['안 나오',['참석','특별배려회원','의무']],['못 나오',['특별배려회원','참석']],['아프',['건강','특별배려회원']],['병',['건강','특별배려회원','병자']],['노인',['고령','특별배려회원']],['고령',['특별배려회원','고령']],
+ ['투표',['투표','득표']],['뽑',['선출','선거']],['당선',['선출','당선']],['후보',['후보','피선거권']],['연임',['연임','재선']],['몇 번',['연임','회']],['임기',['임기','3년']],['동점',['동점','득표']],
+ ['총회',['총회']],['정족수',['정족수','과반수']],['과반',['과반수','정족수']],['의결',['의결','정족수']],
+ ['영적보조',['영적보조자','영적 보조']],['신부',['영적보조자','사제']],['수사',['영적보조자','수도자']],['지도신부',['영적보조자']],
+ ['방문',['형제적 방문','사목 방문','방문']],['감찰',['형제적 방문','사목 방문']],['시찰',['방문']],
+ ['이사',['전출','전입']],['옮기',['전출','전입']],['다른 형제회',['전출','전입']],
+ ['청년',['프란치스칸 청년회','유프라']],['유프라',['프란치스칸 청년회']],['어린이',['소년회','어린이']],
+ ['십자가',['표지','타우']],['타우',['표지','타우']],['복장',['표지']],
+ ['죽',['선종','사망','장례']],['장례',['장례','선종']],['선종',['선종','장례','사망']],
+ ['만들',['설립']],['새 형제회',['설립','준비형제회']],['없애',['폐쇄','정지']],['문 닫',['폐쇄']],
+ ['기도',['기도','성무일도','전례']],['미사',['미사성제','성체']],['고해',['화해성사','회개']],['가난',['가난','청빈']],
+ ['겸직',['겸직']],['서기',['서기']],['회계',['회계']],
+ ['누가 받',['받아들인']],['받나요',['받아들인']],['받아들',['받아들인']],['누가 하',['주관','주례','주재']],['주관',['주관','주례','주재']],
+ ['안 내',['납부','이행하지','미납']],['안 하',['이행하지']],['안 지키',['이행하지','어긋나는']],
+ ['종신서약',['서약']],['유기서약',['서약']],
+ ['예식',['예절','예식']],['예절',['예절']],['입회식',['입회예절']],['서약식',['서약예절','서약']],['환영식',['지원자 환영식','환영식']],['갱신식',['갱신예절','서약 갱신']],['선거식',['선거 예식']],['설립식',['설립 예절']],['배지',['배지','표지']],['은경축',['서약 기념예절','은경축','25주년']],['금경축',['서약 기념예절','금경축','50주년']],['주년',['서약 기념예절']],['기도문',['기도','기도합시다']],['시작기도',['집회 시작','평의회 시작']],['마침기도',['집회 끝','평의회 끝']],['강복',['강복','축복']],['축복',['강복','축복']],['약속식',['약속 예절']],['전대사',['전대사','대사']],['대사',['대사']],['독서',['독서','부록']],['성무일도',['성무일도']],['미사',['미사']],
+ ['규정 바꾸',['개정']],['개정',['개정']],['해석',['해석']],
+];
+const STOP=new Set('회칙 회헌 국가규정 세칙 국가세칙 형제회 회원 어떻게 어떤 무엇 무슨 뭐 뭔가요 언제 누가 누구 왜 어디 해야 하나요 하는 하면 되나요 되는 있나요 있는 없나요 경우 때 관련 대한 대해 규정 조항 알려 주세요 알려줘 싶어요 궁금 합니다 인가요 건가요 것 수 좀 그 이 저'.split(' '));
+const PART=/(으로는|에서는|에게는|이라면|라면|하려면|하면은|하나요|되나요|인가요|있나요|없나요|했을때|할때|하면|되면|에서|에게|으로|부터|까지|이나|이랑|하고|이고|은|는|이|가|을|를|에|의|도|로|와|과|만|요)$/;
+let DATA=[],BY={},cur={q:'',topic:'',doc:'all',limit:{}};
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const label=a=>a.label?a.label:a.num===0?`${a.doc} 머리말`:(a.id.endsWith('-A')?`${a.doc} 부칙 제${a.num}조`:`${a.doc} 제${a.num}조`);
+const where=a=>[a.chapter,a.section].filter(Boolean).join(' · ');
+
+// 질문을 '개념' 단위로 나눈다: 낱말 하나와 그 낱말의 규정 용어(동의어)가 한 개념이다.
+function terms(q){
+ const raw=q.replace(/[?？!.,·"“”'‘’()]/g,' ').split(/\s+/).filter(Boolean);
+ const base=[];
+ for(let w of raw){ if(STOP.has(w))continue; let s=w.replace(PART,''); if(s.length<1)continue; if(!STOP.has(s))base.push(s); }
+ const t=new Map(); base.forEach((w,i)=>{ if(!t.has(w)) t.set(w,[1,i]); });
+ const joined=' '+q+' '; let extra=base.length;
+ cur.soft=new Set();
+ for(const g of GROUPS){ for(const k of g){ let i=base.findIndex(b=>b.includes(k)); if(i<0&&k.includes(' ')&&joined.includes(k)) i=extra++; if(i<0) continue; cur.soft.add(i); g.forEach(v=>{ if(!t.has(v)) t.set(v,[.7,i]); }); break; } }
+ const covered=new Set();
+ for(const [k,vs] of SYN){
+  if(!(joined.includes(k)||base.some(b=>b.includes(k)&&k.length>1))) continue;
+  if(k.includes(' ')) k.split(' ').forEach(pt=>base.forEach(b=>{ if(b.startsWith(pt)) covered.add(b); }));
+  let cid=base.findIndex(b=>b.includes(k)||k.includes(b));
+  if(cid<0) cid=extra++;
+  vs.forEach(v=>{ const wt=k.includes(' ')?1:.7; if(!t.has(v)||t.get(v)[0]<wt) t.set(v,[wt,cid]); });
+ }
+ let ts=[...t].map(([w,[wt,c]])=>[w,wt,c]).filter(([w])=>w.length>1||/\d/.test(w));
+ // 자료 어디에도 없는 낱말로만 된 개념(‘싶어요’ 같은 말)은 뺀다
+ const live=new Set(ts.filter(([w])=>idf(w)>0&&DF[NZ(w)]>0).map(x=>x[2]));
+ cur.unknown=base.filter((w,i)=>w.length>1&&!live.has(i)&&!covered.has(w));
+ return ts.filter(x=>live.has(x[2]));
+}
+function score(a,ts){
+ const n=norm(a);
+ let s=0; const got=new Set();
+ for(const [w0,wt,c] of ts){
+  const w=NZ(w0), h=cnt(n.h,w), g=cnt(n.g,w), b=cnt(n.b,w);
+  if(h||g||b){ got.add(c); s+=wt*idf(w)*(h*4+g*2+Math.min(b,3)+1); }
+ }
+ // 한 단락(제목 포함) 안에 함께 나오는 개념 수
+ let pm=0; const hc=new Set(ts.filter(([w])=>n.h.includes(NZ(w))).map(x=>x[2]));
+ for(const pp of n.p){ const c=new Set(hc); ts.forEach(([w,,k])=>{ if(pp.includes(NZ(w))) c.add(k); }); if(c.size>pm) pm=c.size; }
+ if(!n.p.length) pm=hc.size;
+ let hpm=0; const hard=ts.filter(x=>!(cur.soft&&cur.soft.has(x[2]))), hn=new Set(hard.map(x=>x[2])).size;
+ for(const pp of n.p){ const c=new Set(); hard.forEach(([w,,k])=>{ if(pp.includes(NZ(w))||n.h.includes(NZ(w))) c.add(k); }); if(c.size>hpm) hpm=c.size; }
+ return {s:s*(pm===got.size?1.6:1),m:got.size,pm,cs:got,hpm:hpm>=hn?99:hpm};
+}
+const DF={}, NZ=s=>s.replace(/\s+/g,'');
+function norm(a){ if(!a._n) a._n={h:NZ(a.title+a.section+a.chapter),g:NZ(a.tags.join('')),b:NZ(a.paras.join('')),p:a.paras.map(NZ)}; return a._n; }
+function idf(w){ w=NZ(w); if(!(w in DF)){ DF[w]=DATA.filter(a=>{const n=norm(a);return (n.h+n.b).includes(w)}).length; } return Math.log((DATA.length+1)/(DF[w]+1))+0.3; }
+function cnt(s,w){ let n=0,i=0; while((i=s.indexOf(w,i))>-1){n++;i+=w.length;} return n; }
+function direct(q){
+ const m=q.match(/(회칙|회헌|국가\s*규정|규정|국가\s*세칙|세칙)\s*제?\s*(\d+)\s*조?/);
+ if(!m)return null;
+ const d=m[1].replace(/\s/g,'');
+ const doc=d==='회칙'?'회칙':d==='회헌'?'회헌':/세칙/.test(d)?'국가세칙':'국가규정';
+ return DATA.find(a=>a.doc===doc&&a.num===+m[2]&&!a.id.endsWith('-A'));
+}
+function hl(text,ts){
+ let out=esc(text);
+ const ws=ts.map(t=>t[0]).filter(w=>w.length>1).sort((a,b)=>b.length-a.length).map(w=>esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+ if(!ws.length)return out;
+ return out.replace(new RegExp('('+ws.join('|')+')','g'),'<mark>$1</mark>');
+}
+const SRC={'회칙':'『발자취를 따라서』(2001)','회헌':'『발자취를 따라서』(2001)','예절서':'『발자취를 따라서』(2001)','국가규정':'『국가규정과 국가세칙』(2020)','국가세칙':'『국가규정과 국가세칙』(2020)'};
+function copyText(a){ return `[${label(a)}${a.title?' · '+a.title:''}]\n${a.paras.join('\n')}\n— 출처: ${SRC[a.doc]}`; }
+function card(a,ts,full){
+ const ps=a.paras.map(p=>`<p class="${/^(-|[가-하]\)|\d+\.\s|[①-⑳])/.test(p)?'li':''}">${hl(p,ts)}</p>`).join('');
+ const chip=id=>BY[id]?`<button data-id="${id}">${esc(label(BY[id]))}</button>`:'';
+ const up=a.refs.map(chip).join(''), down=a.cited_by.map(chip).join('');
+ return `<article class="art${full?'':' fold'}" style="--k:${COLOR[a.doc]}" id="a-${a.id}">
+  <div class="ah"><span class="badge">${esc(a.doc)}</span><h3><button data-id="${a.id}">${esc(label(a).replace(a.doc,'').replace(/^\s*·?\s*/,''))||esc(label(a))}${a.title?' · '+esc(a.title):''}</button></h3></div>
+  <div class="where">${esc(where(a))}</div><div class="body">${ps}</div>
+  <div class="acts">${full?'':`<button class="open" data-open="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span>전문 펼치기</span></button>`}<button class="star${SAVED.includes(a.id)?' on':''}" data-star="${a.id}" aria-label="저장"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1L3.2 9.4l6.1-.8z"/></svg><span>${SAVED.includes(a.id)?'저장됨':'저장'}</span></button><button class="copy" data-copy="${a.id}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span>복사</span></button></div>
+  ${up?`<div class="rel"><span>근거 조항</span>${up}</div>`:''}
+  ${down?`<div class="rel"><span>이 조항을 인용한 조항</span>${down}</div>`:''}
+ </article>`;
+}
+function render(){ render0(); markFolds(); }
+function render0(){
+ const out=$('out');
+ const atHome=cur.view!=='one'&&cur.view!=='toc'&&!cur.q&&!cur.topic;
+ document.querySelector('header').hidden=!atHome; $('topbar').hidden=atHome;
+ $('q2').value=cur.q||''; $('q2').placeholder=cur.topic?`주제: ${cur.topic} · 다른 질문 입력`:'다시 찾기';
+ if(cur.view==='one'){
+  const a=BY[cur.id]; $('info').textContent=label(a);
+  out.innerHTML=`<button class="more" id="back">${cur.prev==="toc"?"← 목차로 돌아가기":"← 검색 결과로 돌아가기"}</button>`+card(a,cur.ts||[],true);
+  $('tabs').innerHTML=''; return;
+ }
+ if(cur.view==='toc'){ renderToc(); return; }
+ let list=[];
+ const ts=cur.q?terms(cur.q):[];
+ cur.ts=ts;
+ if(cur.q){
+  const d=direct(cur.q);
+  const nc=new Set(ts.map(x=>x[2])).size; cur.relaxed=0;
+  const all=DATA.map(a=>({a,...score(a,ts)})).filter(x=>x.s>0);
+  // '역할·절차' 같은 일반어(soft)는 맞는 조항이 없으면 조건에서 빼고 순위에만 쓴다
+  const hard=[...new Set(ts.map(x=>x[2]))].filter(c=>!cur.soft.has(c));
+  list=all.filter(x=>x.m>=nc);
+  if(!list.length&&hard.length&&hard.length<nc){ const hs=new Set(hard); list=all.filter(x=>hard.every(c=>x.cs.has(c))); if(list.length){ list.forEach(x=>{x.m=nc;x.pm=Math.max(x.pm,x.hpm)}); } }
+  if(!list.length) for(let k=nc;k>=1;k--){ list=all.filter(x=>x.m>=k); if(list.length){ cur.relaxed=nc-k; break; } }
+  // 낱말이 둘 이상이면, 같은 단락에서 함께 나오는 조항만 앞에 둔다(없으면 조항 전체 기준 유지)
+  let near=[];
+  if(!cur.relaxed&&nc>=2){ near=list.filter(x=>x.pm>=nc); if(near.length){ cur.loose=list.filter(x=>x.pm<nc); list=near; } else cur.loose=[]; } else cur.loose=[];
+  cur.partial=(!cur.relaxed&&nc>=2)?cur.loose.concat(all.filter(x=>x.m===nc-1)).sort((x,y)=>y.s-x.s):[];
+  if(cur.partial.length){ const pt=cur.partial[0].s; cur.partial=cur.partial.filter(x=>x.s>=pt*0.15).slice(0,30); }
+  if(d){ list=[{a:d,s:1}]; cur.relaxed=0; }
+  else if(list.length){
+   const top=Math.max(...list.map(x=>x.s)), dt={};
+   list.forEach(x=>dt[x.a.doc]=Math.max(dt[x.a.doc]||0,x.s));
+   list=list.filter(x=>x.s>=top*(cur.relaxed?0.12:0.04)&&x.s>=dt[x.a.doc]*(cur.relaxed?0.35:0.15));
+  }
+ } else if(cur.topic){
+  list=DATA.filter(a=>a.tags.includes(cur.topic)).map(a=>({a,s:score(a,[[cur.topic.split(/[·(]/)[0],1,0]]).s}));
+  list.forEach(x=>x.s+= (cur.topic.split(/[·(]/).some(k=>k&&(x.a.title+x.a.section).includes(k.replace(')','')))?50:0));
+ }
+ if(!cur.q&&!cur.topic){
+  $('info').textContent=`조항 ${DATA.length}개`;
+  $('tabs').innerHTML=`<button id="tocbtn">문서별 목차 보기</button>`;
+  let seen=false; try{seen=!!localStorage.getItem('ofs-intro')}catch(e){}
+  out.innerHTML=(seen?'':`<div class="intro" id="intro"><h2>처음 오셨나요?</h2><ul>
+   <li>궁금한 것을 <b>문장 그대로</b> 적어도 됩니다. 예: “평의원이 중간에 그만두면?”</li>
+   <li>자판의 <b>마이크 버튼</b>을 누르고 말로 물어도 됩니다.</li>
+   <li>조항을 누르면 그 조항만 크게 보이고, <b>복사</b> 버튼으로 카카오톡에 보낼 수 있습니다.</li>
+   <li>글자가 작으면 이 안내 바로 위의 <b>가+</b> 버튼을 누르십시오.</li>
+   <li><b>홈 화면에 두기</b> — 아이폰: 사파리 아래쪽 공유 버튼 → ‘홈 화면에 추가’ / 안드로이드: 크롬 오른쪽 위 ⋮ → ‘홈 화면에 추가’</li>
+  </ul><button id="introok" class="ok">알겠습니다</button></div>`)+
+  (SAVED.filter(id=>BY[id]).length?`<h2 class="exh">내가 저장한 조항</h2><div class="mine">${SAVED.filter(id=>BY[id]).map(id=>{const a=BY[id];return `<button data-id="${id}" style="--k:${COLOR[a.doc]}"><span class="badge">${esc(a.doc)}</span>${esc(label(a).replace(a.doc,'').replace(/^\s*·?\s*/,''))}${a.title?' · '+esc(a.title):''}</button>`}).join('')}</div>`:'')+
+  (RECENT.length?`<h2 class="exh">최근 찾은 질문 <button class="clr" id="clrrec">지우기</button></h2><div class="rec">${RECENT.map(x=>`<button data-ex="${esc(x)}">${esc(x)}</button>`).join('')}</div>`:'')+
+  `<h2 class="exh">이렇게 물어보세요</h2><div class="ex">${EXAMPLES.map(x=>`<button data-ex="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+  <p class="empty">결과는 회칙 → 회헌 → 예절서 → 국가규정 → 국가세칙 순서로 묶여 나옵니다. 하위 규정은 늘 상위 규정 아래에서 읽어야 하기 때문입니다.</p>`;
+  return;
+ }
+ list.sort((x,y)=>y.s-x.s);
+ // 결과가 많으면 결과 안의 주제로 좁혀 볼 수 있게 한다
+ let facets=[];
+ if(list.length>12){
+  const fc={}; list.forEach(x=>(x.a.main||[]).forEach(t=>fc[t]=(fc[t]||0)+1));
+  const qt=(cur.q||'')+cur.topic;
+  facets=Object.entries(fc).filter(([t,n])=>n>=2&&n<list.length*0.9&&t!==cur.topic&&!t.split(/[·()]/).some(k=>k.length>1&&qt.includes(k))).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  if(cur.facet&&!fc[cur.facet]) cur.facet='';
+ } else cur.facet='';
+ if(cur.facet) list=list.filter(x=>(x.a.main||[]).includes(cur.facet));
+ const ftxt=facets.length?`<div class="facets"><span>결과가 많습니다. 주제로 좁혀 보십시오</span><div>${[['','전체 '+(cur.facet?'':'')]].concat(facets).map(([t,n])=>`<button data-facet="${esc(t)}" aria-pressed="${(cur.facet||'')===t}">${t?esc(t)+' '+n:'모두 보기'}</button>`).join('')}</div></div>`:'';
+ const tabs=[['all','전체']].concat(DOCS.map(d=>[d[0],d[0]]));
+ const counts={}; list.forEach(x=>counts[x.a.doc]=(counts[x.a.doc]||0)+1);
+ $('info').textContent=list.length?`관련 조항 ${list.length}개`:'찾은 조항이 없습니다';
+ const note=cur.q&&cur.relaxed&&list.length?`<p class="note">질문의 낱말을 모두 담은 조항이 없어서, 일부가 맞는 조항을 보여 드립니다.</p>`:'';
+ $('tabs').innerHTML=tabs.filter(([k])=>k==='all'||counts[k]).map(([k,n])=>`<button data-doc="${k}" aria-pressed="${cur.doc===k}">${n}${k==='all'?'':' '+(counts[k]||0)}</button>`).join('');
+ if(!list.length){
+  const unk=(cur.q&&cur.unknown&&cur.unknown.length)?`<p>‘${cur.unknown.map(esc).join('’, ‘')}’(이)라는 말은 규정집에 나오지 않습니다.</p>`:'';
+  out.innerHTML=suggBox()+`<div class="empty">${unk}<p>다른 낱말로 찾아 보십시오. 예: ‘그만두다’ 대신 ‘사임’, ‘탈퇴’ 대신 ‘퇴회’, ‘회장’ 대신 ‘봉사자’.</p></div>
+  <h2 class="exh">주제로 찾기</h2><div class="ex">${TOPICS.slice(0,8).map(t=>`<button data-topic="${esc(t)}">${esc(t)}</button>`).join('')}</div>
+  <h2 class="exh">이렇게 물어보세요</h2><div class="ex">${EXAMPLES.map(x=>`<button data-ex="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
+  return; }
+const ptxt=(cur.q&&cur.partial&&cur.partial.length&&cur.doc==='all')?(cur.showPartial
+  ?`<section class="group"><h2>일부 낱말만 맞는 조항 <span class="n">${cur.partial.length}개</span></h2><p class="note">질문의 낱말이 일부 빠졌거나, 조항 안에서 서로 떨어진 단락에 나오는 조항입니다. 참고로만 보십시오.</p>`+cur.partial.map(x=>card(x.a,ts)).join('')+`</section>`
+  :`<button class="more" data-partial="1">일부 낱말만 맞는 조항 ${cur.partial.length}개 더 보기</button>`):'';
+ out.innerHTML=suggBox()+ftxt+note+DOCS.filter(d=>cur.doc==='all'||cur.doc===d[0]).map(([doc,,col])=>{
+  const g=list.filter(x=>x.a.doc===doc); if(!g.length)return '';
+  const lim=cur.limit[doc]||(cur.doc==='all'?4:30);
+  return `<section class="group"><h2><span class="dot" style="background:${col}"></span>${doc} <span class="n">${g.length}</span></h2>`+
+   g.slice(0,lim).map(x=>card(x.a,ts)).join('')+
+   (g.length>lim?`<button class="more" data-more="${doc}">${doc}에서 ${g.length-lim}개 더 보기</button>`:'')+`</section>`;
+ }).join('')+ptxt;
+}
+function renderToc(){
+ $('info').textContent='문서별 목차'; $('tabs').innerHTML='';
+ $('out').innerHTML=`<div class="toc">`+DOCS.map(([doc])=>{
+  const arts=DATA.filter(a=>a.doc===doc); let last='',html='';
+  for(const a of arts){ const h=where(a); if(h!==last){ html+=(last?'</ul>':'')+`<h4>${esc(h||'')}</h4><ul>`; last=h; }
+   html+=`<li><button data-id="${a.id}">${esc(label(a))}${a.title?' · '+esc(a.title):''}</button></li>`; }
+  return `<details><summary>${doc} (${arts.length})</summary>${html}</ul></details>`;
+ }).join('')+`</div>`;
+}
+function show(h){ render(); window.scrollTo(0,0); if(location.hash.slice(1)!==h){ if(h) location.hash=h; else history.back(); } }
+function goHome(){ cur={q:'',topic:'',doc:'all',limit:{},view:'list'}; markChips(); $('q').value=''; render(); window.scrollTo(0,0); }
+function go(q){ q=q.trim(); if(!q){ goHome(); return; } RECENT=[q,...RECENT.filter(x=>x!==q)].slice(0,6); ls.set('ofs-recent',RECENT); cur={...cur,q,topic:'',doc:'all',limit:{},view:'list',showPartial:false,facet:''}; markChips(); document.activeElement?.blur(); show('results'); }
+let VOC=null;
+function vocab(){ if(VOC) return VOC; const c={}; DATA.forEach(a=>(a.title+' '+a.paras.join(' ')).split(/[^가-힣]+/).forEach(w=>{ w=w.replace(PART,''); if(w.length>=2&&w.length<=8) c[w]=(c[w]||0)+1; })); return VOC=c; }
+function jamo(w){ let o=''; for(const ch of w){ const c=ch.charCodeAt(0)-0xAC00; if(c<0||c>11171){o+=ch;continue;} o+=String.fromCharCode(0x1100+Math.floor(c/588),0x1161+Math.floor(c%588/28))+(c%28?String.fromCharCode(0x11A7+c%28):''); } return o; }
+function lev(a,b){ const m=a.length,n=b.length; if(Math.abs(m-n)>2) return 9; let p=[...Array(n+1).keys()]; for(let i=1;i<=m;i++){ const q=[i]; for(let j=1;j<=n;j++) q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1)); p=q; } return p[n]; }
+function suggest(w){ const v=vocab(), jw=jamo(w); let best=null,bd=9,bc=0; const lim=w.length>=4?3:2;
+ for(const k in v){ if(Math.abs(k.length-w.length)>1) continue; const d=lev(jw,jamo(k)); const sc=v[k]*(IMP().has(k)?1000:1); if(d<=lim&&(d<bd||(d===bd&&sc>bc))){ best=k;bd=d;bc=sc; } } return best; }
+let IMPS=null; function IMP(){ if(!IMPS){ IMPS=new Set(); GROUPS.flat().forEach(w=>IMPS.add(w)); SYN.forEach(([k,vs])=>{IMPS.add(k);vs.forEach(v=>IMPS.add(v))}); TOPICS.forEach(t=>t.split(/[·()]/).forEach(w=>w&&IMPS.add(w))); } return IMPS; }
+function suggBox(){ if(!cur.q||!cur.unknown||!cur.unknown.length) return '';
+ let q2=cur.q, any=false; cur.unknown.forEach(w=>{ const s=suggest(w); if(s&&s!==w){ q2=q2.replace(w,s); any=true; } });
+ return any?`<div class="sugg">혹시 이것을 찾으셨나요?<br><button data-ex="${esc(q2)}">${esc(q2)}</button></div>`:''; }
+function toast(m){ const t=$('toast'); t.textContent=m; t.classList.add('on'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('on'),1800); }
+function doCopy(txt){
+ const fb=()=>{ const ta=document.createElement('textarea'); ta.value=txt; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); let ok=false; try{ok=document.execCommand('copy')}catch(e){} ta.remove(); toast(ok?'복사했습니다. 카카오톡 등에 붙여 넣으십시오.':'복사하지 못했습니다. 본문을 길게 눌러 복사해 주십시오.'); };
+ try{ navigator.clipboard.writeText(txt).then(()=>toast('복사했습니다. 카카오톡 등에 붙여 넣으십시오.'),fb); }catch(e){ fb(); }
+}
+function markFolds(){ document.querySelectorAll('.fold').forEach(a=>{ const b=a.querySelector('.body'); if(b.scrollHeight<=b.clientHeight+4) a.classList.add('short'); }); }
+function markChips(){ document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===cur.topic)); }
+
+const PAL=[['#ffb25c','#e0772e'],['#7cc4ff','#2f7fd6'],['#8fdc8a','#2f9e5c'],['#c9a2ff','#7c4fd6'],['#ff9a8a','#d6504a'],['#ffd36b','#d69a1f'],['#7fe0d0','#22968a'],['#ffa3d1','#d64f93']];
+$('chips').innerHTML=TOPICS.map((t,i)=>`<button type="button" data-t="${esc(t)}"${i>=8?' class="extra"':''} style="--c1:${PAL[i%8][0]};--c2:${PAL[i%8][1]};--c3:${PAL[i%8][1]}55"><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true">${TICON[t]||'<circle cx="12" cy="12" r="8"/>'}</svg></span>${esc(t)}</button>`).join('');
+$('f').addEventListener('submit',e=>{e.preventDefault();go($('q').value);});
+$('f2').addEventListener('submit',e=>{e.preventDefault();go($('q2').value);});
+$('chiptog').addEventListener('click',()=>{ const o=$('chips').classList.toggle('open'); const b=$('chiptog'); b.setAttribute('aria-expanded',o); b.firstChild.textContent=o?'주제 접기 ':'모든 주제 보기 '; });
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ cur={...cur,q:'',topic:cur.topic===b.dataset.t?'':b.dataset.t,doc:'all',limit:{},view:'list',facet:''};$('q').value='';markChips();if(cur.topic)show('results');else goHome();});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button'); if(!b)return;
+ if(b.dataset.id){ if(cur.view!=='one') cur.prev=cur.view==='toc'?'toc':'list'; cur.view='one'; cur.id=b.dataset.id; show('article'); return; }
+ if(b.id==='back'){ if(location.hash==='#article') history.back(); else { cur.view=cur.prev||'list'; render(); } return; }
+ if(b.dataset.doc){ cur.doc=b.dataset.doc; render(); return; }
+ if(b.dataset.more){ cur.limit[b.dataset.more]=999; render(); return; }
+ if(b.dataset.facet!==undefined){ cur.facet=b.dataset.facet; cur.doc='all'; cur.limit={}; render(); document.querySelector('.bar').scrollIntoView(); return; }
+ if(b.dataset.partial){ cur.showPartial=true; render(); return; }
+ if(b.dataset.open){ const art=b.closest('.art'); const o=art.classList.toggle('opened'); b.querySelector('span').textContent=o?'접기':'전문 펼치기'; b.querySelector('svg').style.transform=o?'rotate(180deg)':''; return; }
+ if(b.dataset.star){ const id=b.dataset.star, on=!SAVED.includes(id); SAVED=on?[id,...SAVED]:SAVED.filter(x=>x!==id); ls.set('ofs-saved',SAVED); document.querySelectorAll(`[data-star="${id}"]`).forEach(x=>{x.classList.toggle('on',on);x.querySelector('span').textContent=on?'저장됨':'저장'}); toast(on?'저장했습니다. 첫 화면 ‘내가 저장한 조항’에서 볼 수 있습니다.':'저장을 취소했습니다.'); return; }
+ if(b.id==='clrrec'){ RECENT=[]; ls.set('ofs-recent',RECENT); render(); return; }
+ if(b.dataset.copy){ doCopy(copyText(BY[b.dataset.copy])); return; }
+ if(b.dataset.topic){ cur={...cur,q:'',topic:b.dataset.topic,doc:'all',limit:{},view:'list',facet:''}; markChips(); show('results'); return; }
+ if(b.dataset.ex){ $('q').value=b.dataset.ex; go(b.dataset.ex); return; }
+ if(b.id==='introok'){ try{localStorage.setItem('ofs-intro','1')}catch(e){} $('intro')?.remove(); return; }
+ if(b.id==='tocbtn'){ cur.view='toc'; show('toc'); return; }
+ if(b.id==='home'){ if(location.hash) location.hash=''; goHome(); return; }
+});
+addEventListener('claude:export',e=>e.detail.setRows('#out',DATA.map(a=>({'조항':label(a),'제목':a.title,'위치':where(a),'본문':a.paras.join('\n')}))));
+
+const FS=[16,18,20,23,26,30]; let fsi=2;
+try{ const v=+localStorage.getItem('ofs-fs'); if(FS.includes(v)) fsi=FS.indexOf(v); }catch(e){}
+function setFs(){ document.documentElement.style.setProperty('--fs',FS[fsi]+'px'); $('fsm').disabled=fsi===0; $('fsp').disabled=fsi===FS.length-1; try{localStorage.setItem('ofs-fs',FS[fsi])}catch(e){} }
+$('fsm').addEventListener('click',()=>{ if(fsi>0){fsi--;setFs();
+addEventListener('scroll',()=>$('totop').classList.toggle('on',scrollY>700),{passive:true});
+$('totop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));} });
+$('fsp').addEventListener('click',()=>{ if(fsi<FS.length-1){fsi++;setFs();
+addEventListener('scroll',()=>$('totop').classList.toggle('on',scrollY>700),{passive:true});
+$('totop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));} });
+setFs();
+addEventListener('scroll',()=>$('totop').classList.toggle('on',scrollY>700),{passive:true});
+$('totop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+addEventListener('hashchange',()=>{
+ const h=location.hash.slice(1);
+ if(!h){ goHome(); return; }
+ if(h==='results'&&(cur.q||cur.topic)){ cur.view='list'; render(); return; }
+ if(h==='toc'){ cur.view='toc'; render(); return; }
+ if(h==='article'&&cur.id){ cur.view='one'; render(); return; }
+ goHome();
+});
+if(location.hash) location.hash='';
+fetch('data.json').then(r=>r.json()).then(d=>{
+ DATA=d; d.forEach(a=>BY[a.id]=a);
+ let last=''; try{last=localStorage.getItem('ofs-q')||''}catch(e){}
+ render();
+}).catch(()=>{$('info').textContent='조항 자료를 불러오지 못했습니다. 다시 열어 주십시오.';});
+}
+</script>
+<script>if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}</script>
+</body>
+</html>

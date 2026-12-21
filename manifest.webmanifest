@@ -1,0 +1,15 @@
+{
+  "name": "재속프란치스코회 규정 찾기",
+  "short_name": "규정 찾기",
+  "description": "회칙·회헌·예절서·국가규정·국가세칙 원문 검색",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf5ee",
+  "theme_color": "#fbf5ee",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
